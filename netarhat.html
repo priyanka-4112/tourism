@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}Explore Netarhat - Jharkhand Tourism{% endblock %}
+
+{% block content %}
+<div class="bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-800 tracking-tight">
+                Netarhat
+            </h1>
+        </div>
+
+        <div class="mt-6 max-w-3xl mx-auto text-center" data-aos="fade-up" data-aos-delay="100">
+            <p class="text-lg text-slate-600 leading-relaxed">
+                Netarhat is a serene hill station, often called the "Queen of Chotanagpur." Famous for its glorious sunrises and sunsets, the town is covered with dense forests and offers a tranquil retreat from city life with its cool, pleasant climate.
+            </p>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='magnolia.jpeg') }}" alt="Magnolia Sunset Point" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Magnolia Sunset Point</h3>
+                <p class="mt-1 text-slate-500">The most famous viewpoint, offering breathtaking sunset views.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='koel.jpeg') }}" alt="Koel View Point" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Koel View Point</h3>
+                <p class="mt-1 text-slate-500">A stunning view of the Koel River meandering through the forests.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="400">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='lodh.jpeg') }}" alt="Lodh Falls" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Lodh Falls</h3>
+                <p class="mt-1 text-slate-500">Jharkhand's highest waterfall, cascading down from 469 feet.</p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+{% endblock %}

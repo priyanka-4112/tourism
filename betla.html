@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}Explore Betla National Park - Jharkhand Tourism{% endblock %}
+
+{% block content %}
+<div class="bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-800 tracking-tight">
+                Betla National Park
+            </h1>
+        </div>
+
+        <div class="mt-6 max-w-3xl mx-auto text-center" data-aos="fade-up" data-aos-delay="100">
+            <p class="text-lg text-slate-600 leading-relaxed">
+                Betla National Park is a beautiful and vast park that was one of the first in India to be declared a tiger reserve. It is home to a rich diversity of wildlife, including elephants, leopards, and various species of deer within a stunning landscape of lush forests and grasslands.
+            </p>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='safari.jpeg') }}" alt="Jeep Safari" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Jeep Safari</h3>
+                <p class="mt-1 text-slate-500">Embark on a thrilling safari to spot wildlife in their natural habitat.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='palamu.jpeg') }}" alt="Palamu Forts" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Palamu Forts</h3>
+                <p class="mt-1 text-slate-500">Explore the historic ruins of two large Chero king forts inside the forest.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="400">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='eleride.jpeg') }}" alt="Elephant Ride" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Elephant Rides</h3>
+                <p class="mt-1 text-slate-500">Experience a unique perspective of the forest with a guided elephant ride.</p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+{% endblock %}

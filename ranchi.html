@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block title %}Explore Ranchi - Jharkhand Tourism{% endblock %}
+
+{% block content %}
+<div class="bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-800 tracking-tight">
+                Ranchi
+            </h1>
+        </div>
+
+        <div class="mt-6 max-w-3xl mx-auto text-center" data-aos="fade-up" data-aos-delay="100">
+            <p class="text-lg text-slate-600 leading-relaxed">
+                Ranchi, the capital of Jharkhand, is a city blessed with immense natural beauty. Nestled in the Chota Nagpur plateau, it is renowned for its lush green hills, barren rocks, and enchanting waterfalls, making it a perfect getaway for nature lovers.
+            </p>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='hundru.jpeg') }}" alt="Hundru Falls" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Hundru Falls</h3>
+                <p class="mt-1 text-slate-500">The stunning Subarnarekha River falls from a height of 322 feet.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='dassam.jpeg') }}" alt="Dassam Falls" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Dassam Falls</h3>
+                <p class="mt-1 text-slate-500">A spectacular waterfall also known as Dassam Gagh.</p>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="400">
+                <div class="overflow-hidden rounded-lg shadow-lg group-hover:shadow-xl transition-shadow duration-300">
+                    <img src="{{ url_for('static', filename='tagore.jpeg') }}" alt="Tagore Hill" class="w-full h-72 object-cover transform group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <h3 class="mt-4 text-xl font-bold text-slate-700">Tagore Hill</h3>
+                <p class="mt-1 text-slate-500">A scenic spot offering panoramic views of the city.</p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+{% endblock %}
